@@ -41,7 +41,7 @@ export function CheckoutFlow({ locale }: { locale: Locale }) {
   // Move focus to the step that just opened so keyboard and screen-reader users follow along.
   useEffect(() => {
     if (!moved.current) return;
-    const h = headings[step - 1].current;
+    const h = headings[step - 1]?.current;
     h?.focus({ preventScroll: true });
     h?.closest("section")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     // eslint-disable-next-line react-hooks/exhaustive-deps
