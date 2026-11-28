@@ -1,0 +1,6 @@
+# Fins de ligne identiques sous Windows et ailleurs
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.glb binary
+*.ico binary
